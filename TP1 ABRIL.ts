@@ -44,7 +44,7 @@ class Vaca implements Animal {
 
 // 3. Función describirAnimal
 function describirAnimal(animal: Animal): void {
-    console.log(El animal ${animal.nombre} hace ${animal.gritar()});
+    console.log(`El animal ${animal.nombre} hace ${animal.gritar()}`);
 }
 
 // 4. Crear las constantes perro, vaca y gato
